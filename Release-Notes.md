@@ -16,7 +16,7 @@ Version 0.3.0.100 (21 Sep 2010)
 
 Version 0.2.40.0 (19 Aug 2010)
 * Improved performance of searching and drawing marks.
-* Added basic settings to define a color of search marks.
+* Added basic settings to define a colour of search marks.
 * Disabled multi-line text search.
 * Fixed: incorrect drawing of search marks in case they are scrolled behind the left screen side.
 
